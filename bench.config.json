@@ -1,0 +1,34 @@
+{
+  "eslintPlugin": {
+    "current": "4.7.0",
+    "patched": {
+      "repo": "git@github.com:smnbbrv/eslint-plugin-better-tailwindcss.git",
+      "ref": "main",
+      "install": "npm install",
+      "build": "npm run build"
+    }
+  },
+  "tailwindcss": {
+    "current": "4.3.3",
+    "patched": {
+      "repo": "git@github.com:smnbbrv/tailwindcss.git",
+      "ref": "main",
+      "path": "packages/tailwindcss",
+      "install": "pnpm install",
+      "build": "pnpm build"
+    }
+  },
+  "rules": [
+    "enforce-canonical-classes",
+    "enforce-shorthand-classes",
+    "no-unknown-classes",
+    "enforce-consistent-variant-order",
+    "enforce-consistent-class-order",
+    "no-conflicting-classes",
+    "enforce-consistent-line-wrapping"
+  ],
+  "codebases": {
+    "files": 120,
+    "literalsPerFile": 20
+  }
+}

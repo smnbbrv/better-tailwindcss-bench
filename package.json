@@ -1,0 +1,13 @@
+{
+  "name": "better-tailwindcss-bench",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup-variants.mjs && pnpm install",
+    "generate": "node scripts/generate-codebases.mjs",
+    "bench": "node scripts/bench.mjs"
+  },
+  "devDependencies": {
+    "seedrandom": "^3.0.5"
+  }
+}
